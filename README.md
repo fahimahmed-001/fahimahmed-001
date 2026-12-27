@@ -4,7 +4,7 @@ Engineer by education, sustainability practitioner by profession, technology ent
 
 I'm an MSc student in Sustainability at Texas State University with an undergraduate background in Engineering. My research interest is data centers and the emerging challenges around them.
 
-I have 9+ years of professional experience with multinational organizations in EHS, sustainability, supply chain and lean operations management. I love turning data into clear visualizations that help people understand, find patterns, interact and take action.
+I have professional experience with multinational organizations in EHS, sustainability, supply chain and lean operations management. I love turning data into clear visualizations that help people understand, find patterns, interact and take action.
 
 **My motto:** Remain curious.
 

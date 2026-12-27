@@ -43,12 +43,21 @@ In my free time, I do [photography](https://iamfahim.com/).
 <p><a href="https://fahimahmed-001.github.io/planets-overhead/"><b>Open the live page</b></a> · <a href="https://github.com/fahimahmed-001/planets-overhead">Code</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://calculate-ghg.streamlit.app/"><img src="https://raw.githubusercontent.com/fahimahmed-001/GHG-Calculator-/main/preview.png" alt="GHG calculator showing Scope 1 and Scope 2 results"></a>
+<h3>GHG Calculator: Scope 1 and 2</h3>
+<p>Calculate greenhouse gas emissions from fuel, refrigerants and electricity. Every result shows its factor, source and the reporting standards it supports. Includes a what-if tool and a beginner manual.</p>
+<p><a href="https://calculate-ghg.streamlit.app/"><b>Open the live app</b></a> · <a href="https://github.com/fahimahmed-001/GHG-Calculator-">Code</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ## How I work
 
 I come up with the ideas and questions, choose the data sources, direct the design and features, and check the results. I use agentic AI to help turn those ideas into reality. Every project lists its sources and limits.
 
-**Used in these projects:** Python, pandas, JavaScript, HTML, CSS and public data from OSHA, USGS and NASA
+**Used in these projects:** Python, pandas, JavaScript, HTML, CSS and Streamlit, and public data from OSHA, USGS, NASA, EPA and the GHG Protocol
 
 **Also in my toolkit:** SQL, for writing scripts and managing queries

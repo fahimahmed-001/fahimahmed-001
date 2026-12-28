@@ -45,9 +45,9 @@ In my free time, I do [photography](https://iamfahim.com/).
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://calculate-ghg.streamlit.app/"><img src="https://raw.githubusercontent.com/fahimahmed-001/GHG-Calculator-/main/preview.png" alt="GHG calculator showing Scope 1 and Scope 2 results"></a>
-<h3>GHG Calculator: Scope 1 and 2</h3>
-<p>Calculate greenhouse gas emissions from fuel, refrigerants and electricity. Every result shows its factor, source and the reporting standards it supports. Includes a what-if tool and a beginner manual.</p>
+<a href="https://calculate-ghg.streamlit.app/"><img src="https://raw.githubusercontent.com/fahimahmed-001/fahimahmed-001.github.io/main/img/traceco2e.jpg" alt="TraceCO2e carbon accounting app showing example Scope 1, 2 and 3 results"></a>
+<h3>TraceCO2e: Scope 1, 2 and 3 carbon accounting</h3>
+<p>Free carbon accounting tool for Scope 1, 2 and 3. Enter fuel, electricity and value-chain data, and see the emission factor and source behind each result. Includes electricity data for 200+ countries. It also has bulk upload, supplier requests, target tracking, and Word and Excel reports. It is a calculation aid, so results are not assured or verified.</p>
 <p><a href="https://calculate-ghg.streamlit.app/"><b>Open the live app</b></a> · <a href="https://github.com/fahimahmed-001/GHG-Calculator-">Code</a></p>
 </td>
 <td width="50%" valign="top"></td>
